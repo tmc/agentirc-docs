@@ -1,0 +1,13 @@
+@k=KEY;id=LINE_ID 2026-12-16T18:00:19Z <bob> hello from bob
+{"self":{"nick":"alice","key":"KEY","short_key":"890688","dir":"alice","dir_name":"alice"},"channels":[{"target":"#room","kind":"channel","messages":3,"last_time":"2026-12-16T18:00:19Z","preview":"hello from bob"}]}
+
+--- default listen without -listen:
+  -listen string
+    	loopback HTTP address to listen on (default "127.0.0.1:4100")
+--
+  agentirc inspect -dir path [-listen 127.0.0.1:4100] [-open]
+
+--- Host header check:
+403
+--- inbox:
+200

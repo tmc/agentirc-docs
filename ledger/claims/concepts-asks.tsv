@@ -1,0 +1,10 @@
+# claim	evidence
+ask line format, op= only when operator differs from to	agentirc SOURCE_REV internal/inbox/inbox.go:78-88
+to: key, pinned-to-one name, or operator; unpinned name refused	agentirc SOURCE_REV internal/cli/mcp_inbox.go:75-98; observed ledger/samples/concepts-asks/output.txt
+answer: reply in thread or answer ID / [answer ID], from to or op key	agentirc SOURCE_REV internal/inbox/inbox.go:91-142
+refused lines counted	agentirc SOURCE_REV internal/inbox/inbox.go:53-55
+agentirc inbox -dir, -answer	agentirc SOURCE_REV internal/cli/mcp_inbox.go:220-245; observed output.txt
+inspector inbox: typed answer sent as [answer ID] text	agentirc SOURCE_REV internal/inspect/inbox.html:107; internal/inspect/inbox.go:243
+web Inbox Approve/Deny send yes/no via the inspector API	agentirc SOURCE_REV internal/webui/index.html:705-719; internal/webui/server.go:144-149
+wait_seconds at most 600; irc_wait ask	agentirc SOURCE_REV internal/cli/mcp_inbox.go:100,195-196; internal/cli/mcp.go:1207
+the [ask … to=KEY op=KEY] line on the page is a format example, not the recorded run (which asks the operator, so has no op=)	agentirc SOURCE_REV internal/inbox/inbox.go:78-88; ledger/samples/concepts-asks/output.txt

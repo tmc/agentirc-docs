@@ -1,0 +1,7 @@
+@k=KEY;id=LINE_ID 2026-12-16T18:00:15Z <bob> hello from bob
+pinned KEY bob 2026-12-16T18:00:15Z
+bob	KEY	2026-12-16T18:00:15Z
+pinned (as bob)
+claimed
+--- alice/peers
+KEY bob 2026-12-16T18:00:15Z

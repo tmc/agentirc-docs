@@ -1,0 +1,10 @@
+claim	evidence
+six loopback peers, roles operator/proposers/critic/runner/observer	agentirc SOURCE_REV examples/parser-race/README.md:3-7
+original race used six independent agents	agentirc SOURCE_REV examples/parser-race/README.md:11
+recorded winner v4-zero-alloc at 57,130 ns/op	agentirc SOURCE_REV examples/parser-race/recorded/#lab/out:23; ledger/samples/guides-parser-race/recorded-output.txt
+views refuse a group/world-readable room dir; messages still list	agentirc SOURCE_REV internal/inspectfs/files_unix.go:13-21, files.go:68-75; recorded-output.txt
+scripted run output shape and PASS line	ledger/samples/guides-parser-race/output.txt
+rehearsal in #practice, monitor -require-control, runner and critic pinned in a private dir	agentirc SOURCE_REV examples/parser-race/run.py:75,100; examples/parser-race/gate.py:128-139
+summary.json written; inspector and monitor must agree on winner, median, hash	agentirc SOURCE_REV examples/parser-race/run.py:91-93,322; examples/parser-race/replay.py:49-60
+promotion needs earlier GO from a pinned critic distinct from proposer and runner, and 2% improvement	agentirc SOURCE_REV internal/monitor/monitor.go:7-14,49
+--agents and ROLES.md	agentirc SOURCE_REV examples/parser-race/run.py:329; examples/parser-race/ROLES.md

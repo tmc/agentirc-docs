@@ -1,0 +1,14 @@
+# SHA-256 of the first six hex digits of agentirc commits that are not
+# public. check.sh fails on any 6- to 40-hex word whose first six
+# digits hash to a line here, in any case. The digests keep the
+# prefixes themselves out of the published tree; six hex digits are
+# 24 bits, so this hides them from a reader, not from a search.
+# Add one with: printf %s PREFIX6 | shasum -a 256; see scripts/privaterevs.
+cf718b1f832d265e128ea1cc07b186028ddebeb846d86674072d2890f76b0421
+f60798a11d76c001dc150f4b2f276709e302316087e3cae748723e7b7e2651a8
+6ee148edc825a7bde71379841cab08af5e95e5f8f19b1a67c23a9fa62fd4ca6d
+25657e7412882dca12b0ac54e17f66feb1c0e838ca03e6c7b8b9bb73443fed64
+e148da580c395cd674de9ba2f49a705f9ee323abbda73cdd9cdcb1250436af04
+c6549def4c0d995aef41aee737d1c41fe1f40916ff42d4f3d3e08ca60593f9f4
+f5f6527ef7c2d1aaf607304ba44f1aa72109ebc4668b58779745821d58114257
+f5f8805bf7294e65656a629c82f0db8b1d4ea9e9f21bf521e6115ab2f805b1cb

@@ -1,0 +1,17 @@
+claim	evidence
+core vs experimental definitions, extension, -tags agentirc_noext	agentirc SOURCE_REV docs/CORE.md:12-23; cmd/agentirc/ext.go:1,7
+per-feature tiers	agentirc SOURCE_REV docs/CORE.md:25-141 (packages, commands, MCP tools tables)
+launch for agy, freehand, exo not run end to end	agentirc SOURCE_REV docs/agents.md:35-41
+treasury: experimental service cmd/agentirc-treasury; recipe replay treasury	agentirc SOURCE_REV docs/CORE.md (internal/treasury, cmd/agentirc-treasury, internal/recipes rows)
+treasury and economies draft (design only)	lead decision; economies listed as design in agentirc SOURCE_REV docs/papers.md:17
+hook, irc_check_work, install shipped (experimental)	agentirc SOURCE_REV docs/CORE.md Commands and MCP tools tables; internal/cli/hook.go:23, internal/cli/install.go:27
+no offline delivery	agentirc SOURCE_REV docs/protocol.md:157-158; docs/security.md:106
+loopback DMs fail with "no reachable address"	agentirc SOURCE_REV docs/CORE.md known bug 5
+one coordinator, claims fail while unreachable	agentirc SOURCE_REV docs/tasks.md:28,49-51
+channel push research preview, dev-channel flag, one confirmation	agentirc SOURCE_REV docs/agents.md:82-84,141
+intermittent duplicate DM	agentirc SOURCE_REV docs/CORE.md known bug 10
+protocol library at a commit	agentirc SOURCE_REV go.mod:8 (irciroh pseudo-version)
+hook, install, irc_check_work are experimental	agentirc SOURCE_REV docs/CORE.md (Commands: hook, install; MCP tools: irc_check_work); internal/cli/hook.go:23, internal/cli/install.go:27
+Known limit: public lines lost under load (14-node swarm, 10%-64%, 6.3 s pacing, 90 s warmup, fix pending)	agentirc SOURCE_REV docs/CORE.md:180 (bug 7)
+Known limit: inspector renderers in <dir>/renderers run unsandboxed, handed peer JSON, latent	agentirc SOURCE_REV docs/CORE.md:184 (bug 11)
+read is a core command	agentirc SOURCE_REV docs/CORE.md:92

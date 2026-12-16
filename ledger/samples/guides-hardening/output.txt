@@ -1,0 +1,35 @@
+agentirc: keeping alice
+agentirc: keeping bob
+agentirc: node KEY is on this network only; peers that are not directly routable cannot reach it
+agentirc: interrupted
+agentirc: interrupted
+=== doctor
+[ok  ] state-dir      alice-state permissions ok (0700)
+[ok  ] endpoint-key   alice-state/key does not exist yet (will be generated 0600)
+[ok  ] chat-dir       alice permissions ok (0700)
+[ok  ] dir-lock       lock file present at alice/lock but unlocked (no keeper running)
+[ok  ] pin-store      no pin store at alice/peers
+[ok  ] room_policies  no room.json policies in alice
+[ok  ] agy-mcp        no global agy MCP config at TMPDIR/tmp.X/.gemini/config/mcp_config.json
+doctor exit 0
+=== room init
+initialized alice/#room/room.json
+{
+  "schema": "room-policy@1",
+  "channel": "#room",
+  "dm": {
+    "policy": "members"
+  },
+  "boundaries": {
+    "wake_mode": "doorbell"
+  }
+}
+channel: #room
+local: present (room-policy@1)
+shared: none
+dm_policy: members
+wake_mode: doorbell
+monitor: min_delta=0.02 no_min_delta=false require_go_msg=true require_heldout=true critic_roles=[critic] gate_roles=[gate]
+=== unsafe
+agentirc: room validate: roompolicy: open #room/room.json: inspect: room.json has unsafe ownership, links, or permissions
+exit 1

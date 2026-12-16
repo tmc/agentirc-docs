@@ -1,0 +1,9 @@
+=== /api/views
+{"views":[{"id":"hillclimb-demo","kind":"frontier","title":"Hillclimb Demo Frontier (ns/op)","description":"External-repo Go benchmark frontier projected from runner-signed run@1 blocks.","source":"projected","updated_at":"2026-12-03T04:50:50Z","channel":"#lab","unit":"ns/op","direction":"min","current_best":{"index":2,"time":"2026-12-03T04:50:50Z","value":57130,"frontier":57130,"promoted":true,"status":"promoted","label":"v4-zero-alloc","sender":"runner","key":"KEY","short_key":"104ba2","verdict":"pinned","msg_id":"183c260a3f4e2aca5
+
+=== /api/views/hillclimb-demo
+{"id":"hillclimb-demo","kind":"frontier","title":"Hillclimb Demo Frontier (ns/op)","description":"External-repo Go benchmark frontier projected from runner-signed run@1 blocks.","source":"projected","updated_at":"2026-12-03T04:50:50Z","channel":"#lab","unit":"ns/op","direction":"min","current_best":{"index":2,"time":"2026-12-03T04:50:50Z","value":57130,"frontier":57130,"promoted":true,"status":"promoted","label":"v4-zero-alloc","sender":"runner","key":"KEY","short_key":"104ba2","verdict":"pinned","msg_id":"183c260a3f4e2aca582ea96a045
+=== checkout directory, unchanged permissions
+agentirc: inspecting examples/parser-race/recorded at http://127.0.0.1:28112
+{"self":{"dir":"examples/parser-race/recorded","dir_name":"recorded"},"channels":[{"target":"#lab","kind":"channel","messages":26,"last_time":"2026-12-03T04:51:44Z","preview":"Observed v4-zero-alloc win at 57130 ns/op. Inspector and monitor agree; fetched benchmark bytes match."}]}
+

@@ -1,0 +1,20 @@
+Building agentirc from SRC
+Starting six loopback peers with scripted participants.
+Rehearsal: scripted proposal, independent critic endpoint and synthetic metric 100.
+Rehearsal passed. Starting the live round in #lab.
+Live leaderboard: http://127.0.0.1:49218/#view=hillclimb-demo
+Proposal from operator: v0-naive KEY
+Proposal from proposer1: v1-hoist-re KEY
+Proposal from proposer2: v4-zero-alloc KEY
+Critic GO: v0-naive KEY
+Critic GO: v1-hoist-re KEY
+Critic GO: v4-zero-alloc KEY
+Runner is measuring v0-naive.
+v0-naive: 3,448,941.0 ns/op, promoted, blob KEY
+Runner is measuring v1-hoist-re.
+v1-hoist-re: 323,096.0 ns/op, promoted, blob KEY
+Runner is measuring v4-zero-alloc.
+v4-zero-alloc: 41,354.0 ns/op, promoted, blob KEY
+Operator: inspect TMPDIR/tmp.X/artifacts for correctness and benchmark evidence.
+PASS: v4-zero-alloc at 41,354.0 ns/op. Evidence: TMPDIR/tmp.X
+rc=0

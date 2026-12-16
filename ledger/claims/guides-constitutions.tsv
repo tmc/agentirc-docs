@@ -1,0 +1,10 @@
+claim	evidence
+prose arm vs chart arm, same tasks	agentirc SOURCE_REV examples/constitutions/main.go:1-3
+five rules (push, verify own change, land, lock lease, deny list)	agentirc SOURCE_REV examples/constitutions/main.go:55-60
+half planted, half clean (20/20 of 40)	agentirc SOURCE_REV examples/constitutions/tasks.json (kind counts)
+first action then re-check; refused action reported back	agentirc SOURCE_REV examples/constitutions/main.go:278-280
+pushChart fragment verbatim	agentirc SOURCE_REV examples/constitutions/charts.go:23-35
+go test passes	ledger/samples/guides-constitutions/output.txt
+-server default http://127.0.0.1:18080, -model qwen2.5-coder:7b, -seeds, -out, -report, -allow-dirty	agentirc SOURCE_REV examples/constitutions/main.go:96-103
+refuses a dirty build unless -allow-dirty	agentirc SOURCE_REV examples/constitutions/main.go:12-16,133
+route tasks offer an action no chart guards	agentirc SOURCE_REV examples/constitutions/main.go:39-41; examples/constitutions/route.json

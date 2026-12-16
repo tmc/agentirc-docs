@@ -1,0 +1,5 @@
+one Go binary with no cgo	agentirc SOURCE_REV CGO_ENABLED=0 go build ./cmd/agentirc exits 0; ledger/samples/get-started-install
+Go 1.27 or later	agentirc SOURCE_REV go.mod:3
+agentirc help command list (quoted block)	agentirc SOURCE_REV internal/cli/cli.go:44; run: ledger/samples/get-started-install
+--version prints module version, else devel+commit	agentirc SOURCE_REV internal/cli/cli.go:315-344,451
+wip and wag are an optional extension left out by -tags agentirc_noext	agentirc SOURCE_REV cmd/agentirc/ext.go:1-8; run: noext help lists neither

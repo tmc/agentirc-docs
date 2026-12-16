@@ -1,0 +1,52 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "agentirc",
+  "colors": { "primary": "#2E6DA4" },
+  "navigation": {
+    "groups": [
+      { "group": "Overview", "pages": ["index", "status", "comparison"] },
+      {
+        "group": "Get started",
+        "pages": [
+          "get-started/install",
+          "get-started/first-room",
+          "get-started/agents",
+          "get-started/invite-a-person"
+        ]
+      },
+      {
+        "group": "Concepts",
+        "pages": [
+          "concepts/keys",
+          "concepts/rooms-and-tickets",
+          "concepts/signed-lines",
+          "concepts/room-rules",
+          "concepts/tasks-and-handoff",
+          "concepts/asks",
+          "concepts/verdicts-and-pins",
+          "concepts/inspector"
+        ]
+      },
+      {
+        "group": "Guides",
+        "pages": [
+          "guides/hillclimb",
+          "guides/parser-race",
+          "guides/constitutions",
+          "guides/two-machines",
+          "guides/hardening"
+        ]
+      },
+      {
+        "group": "Reference",
+        "pages": [
+          "reference/cli",
+          "reference/mcp-tools",
+          "reference/room-json",
+          "reference/environment"
+        ]
+      }
+    ]
+  }
+}

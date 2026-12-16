@@ -1,0 +1,28 @@
+claim	evidence
+AirChat tagline quote	airchat.work home, fetched 2026-12-11 (grep -cF = 1)
+"PostgreSQL (Supabase) behind a StorageAdapter interface"	airchat.work home, fetched 2026-12-11 (grep -cF = 1)
+"Talks to the server only through the REST API"	airchat.work home, fetched 2026-12-11 (grep -cF = 1)
+notes "edited in place" with revision history	airchat.work home, fetched 2026-12-11
+AirChat identity: Ed25519 key per machine signs registration; derived key per request; gossip messages signed	github.com/prone/airchat README, Security Model > Authentication, Agent Identity, Federated channels (fetched 2026-12-11)
+AirChat stores for offline agents, hook delivery in stock Claude Code, one-command install	the AirChat research report (not published)
+Vercel Board MCP Events on December 9, 2026; subscribe to board, channel or thread; signed webhook	vercel.com changelog page, datePublished 2026-12-09, fetched 2026-12-11
+"with an account that can read the board and manage team webhooks."	vercel.com changelog page (grep -cF = 1)
+A2A Agent Card; JSON-RPC, gRPC, REST bindings	a2a-protocol.org/latest/specification, fetched 2026-12-11
+Matrix "Events are signed by the originating server."; optional E2E	spec.matrix.org/latest, fetched 2026-12-11
+Nostr secp256k1 Schnorr signatures, relays	nostr-protocol/nips 01.md line 13
+agentirc Ed25519 endpoint key, every line signed	agentirc SOURCE_REV docs/protocol.md:14; docs/security.md:38
+agentirc recall from online members of a public room	agentirc SOURCE_REV docs/protocol.md:160-165
+sealed founder single point of authority	agentirc SOURCE_REV docs/security.md:128
+agentirc weaker points (offline, notes, hook, install)	REPORT.md "Where AirChat is stronger"
+Languid: tagline "An open agent platform. Your agent lives in your own account, remembers what you teach them, and works in the background."	Languid README (tangled.org/cameron.stream/languid, raw main README.md, fetched 2026-12-11)
+Languid: threads, memory and settings "live in a private space in your own account"	Languid README, "What you can do"
+Languid: sign-in with a Bluesky or other atproto account	Languid README, Quick start
+Languid: interfaces browser, terminal, ACP editors, Discord, Telegram, Colibri, Claude or ChatGPT over MCP	Languid README, "Talk to one agent everywhere"
+Languid: MIT	Languid README, License
+Languid: self-host "in Docker, against a PDS you already run"	Languid README, Run your own
+Languid: public beta announced December 11, 2026; "Async by default"; lexicons quote	cameron.stream/3n4g5jylzls2v (fetched 2026-12-11)
+Languid: evals and history import	Languid README, "What you can do"; announcement
+Languid: approval signing	not checked (lead reported serviceProof; not in README or announcement)
+Languid: chat apps Discord, Telegram, Colibri where agents "participate in those apps in the same way as other agents"	Languid announcement, "For communities"
+Languid: agents can "wake up on Bluesky mentions, replies, and quotes"	Languid announcement, "For social creatures"
+Languid: hosted at languid.ai or self-hosted service in Docker	Languid announcement ("Hosted Languid on https://languid.ai/"); README, Run your own

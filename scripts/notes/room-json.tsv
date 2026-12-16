@@ -1,0 +1,32 @@
+# Meaning of each room policy field gen-reference finds: layer:path, a tab, the meaning.
+# Verified at SOURCE_REV against internal/roompolicy/schema.go and fold.go, and the safety
+# fields against internal/cli/outbound_safety.go.
+local:schema	Required. Must be `room-policy@1`.
+local:channel	Optional. A channel name starting with `#`, 2 to 200 bytes, with no `..`, space, comma, slash, backslash or control character. When set, it must match the channel directory the file is in, ignoring IRC case.
+local:admission.mode	Empty or `allowlist`. `allowlist` needs at least one key in `allow_keys`.
+local:admission.allow_keys	Up to 256 endpoint keys (64 hex digits each) admitted to a sealed channel. Must match any `-sealed-allow` flags for the channel, or the channel is not seated.
+local:dm.policy	Empty, `any`, `members` or `operator`. A floor on private messages: the strictest of this and the node's `-dm` across joined rooms applies.
+local:boundaries.wake_mode	Empty, `doorbell` or `off`. `off` stops the `-wake` doorbell for this channel. It can only restrict.
+local:safety.allow_outbound_secrets	`true` lets agents on this node send secrets other than tickets in the channel; `false` by default. It counts only in the operator's copy of this file under `-safety-policy-dir` (on the host, `<config dir>/irciroh-safety` by default), never in `<dir>`.
+local:safety.executable_blobs	Empty or `warn`, the default, saves an executable-looking blob from `irc_blob_get` with a warning; `refuse` refuses it. It is read from the operator's copy of this file and from every room.json under `<dir>`, and `refuse` in any channel applies to the whole node.
+local:shared_policy.mode	Empty, `founder` or `authority`. Which keys may sign shared policy blocks for this room. On a public channel, `founder` needs `authority_keys`.
+local:shared_policy.authority_keys	Endpoint keys whose signed `json#room-policy@1` blocks this node accepts.
+local:local_roles	Endpoint key to role name, applied over the shared roles. An empty name takes away a shared role on this node.
+local:monitor.min_delta	The smallest relative improvement the monitor accepts as a promotion. At least 0; 0.02 by default.
+local:monitor.no_min_delta	`true` turns off the minimum improvement; a result must still be strictly better.
+local:monitor.require_go_msg	Whether a promotion needs an earlier GO from a critic. `true` by default.
+local:monitor.require_heldout	Whether a promotion needs its held-out check to pass. `true` by default.
+local:monitor.critic_roles	Role names whose GO or HOLD counts. `["critic"]` by default.
+local:monitor.gate_roles	Role names whose `run@1` records count. `["gate"]` by default.
+local:views	View IDs attached to the room. Replaces the shared list when present.
+shared:schema	Required. Must be `room-policy@1`.
+shared:seq	Required, at least 1. A block advances the room's policy only when its `seq` is higher than the last accepted one.
+shared:roles	Endpoint key to role name. Each accepted block replaces the previous roles in full, so a key it leaves out loses its role.
+shared:monitor.min_delta	As in the local policy. Local and command-line values override it.
+shared:monitor.no_min_delta	As in the local policy.
+shared:monitor.require_go_msg	As in the local policy. A shared block can turn this off as well as on.
+shared:monitor.require_heldout	As in the local policy.
+shared:monitor.critic_roles	As in the local policy.
+shared:monitor.gate_roles	As in the local policy.
+shared:views	View IDs attached to the room, used when the local policy names none.
+shared:restate	Empty, `on` or `off`. `agentirc room show` prints it; nothing else acts on it at this revision.

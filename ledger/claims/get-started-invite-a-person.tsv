@@ -1,0 +1,7 @@
+serve -key: endpoint key file, generated when missing	agentirc SOURCE_REV internal/cli/main.go:522
+bridge listens on loopback by default	agentirc SOURCE_REV internal/cli/main.go:186
+"running on endpoint" welcome line	agentirc SOURCE_REV internal/cli/bridge.go:2201
+"this server keeps no logs and has no operators; ..."	agentirc SOURCE_REV internal/cli/bridge.go:2202
+hostmask user is the key's first eight hex digits	run: ledger/samples/get-started-invite-a-person
+without relays only directly routable peers can be reached	agentirc SOURCE_REV internal/cli/main.go:526
+irssi itself not driven	untested

@@ -1,0 +1,9 @@
+# One extended regex per MUST row of STYLE.md's notation table.
+# The patterns run under awk, which reads \b as a backspace: write word
+# boundaries as bracket expressions.
+# Product name: lowercase "agentirc" in prose, never capitalized.
+(^|[^A-Za-z0-9_])(Agentirc|AgentIRC|AgentIrc|AGENTIRC)([^A-Za-z0-9_]|$)
+# Keyboard: Ctrl+C, never ctrl-c or Ctrl-C.
+[Cc]trl-[A-Za-z]([^A-Za-z]|$)
+# Unimplemented compare-and-swap edits.
+if-revision

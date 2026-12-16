@@ -1,0 +1,17 @@
+claim	evidence
+doctor output and exit 0	ledger/samples/guides-hardening/output.txt
+doctor exits 1 on a failed check	run 2026-12-11: chat dir 0777 -> [fail] room_policies, exit 1; agentirc SOURCE_REV internal/cli/doctor.go:93-
+pin store exists only after agentirc pin	agentirc SOURCE_REV internal/cli/pin.go:139-141; internal/cli/peers.go:42 (no other writer of peers in internal/cli)
+room init / show / unsafe-permission validate output	ledger/samples/guides-hardening/output.txt
+dm.policy values members/operator/any; wake_mode doorbell/off	agentirc SOURCE_REV internal/roompolicy/schema.go:44-46,222-234
+launch -operator, -dm	agentirc SOURCE_REV internal/cli/launch.go:471; launch -h
+-public joins by name	agentirc SOURCE_REV internal/cli/launch.go:467; internal/cli/mcp.go:253
+-namespace-file PATH or -	agentirc SOURCE_REV internal/cli/main.go:521
+-sealed-allow '#room=KEY' must agree with admission.allow_keys	agentirc SOURCE_REV internal/cli/main.go:190,366,394
+serve -listen unix:PATH	agentirc SOURCE_REV internal/cli/main.go:186; internal/unixsock/listen_unix.go
+mcp -dm-it2-session and -channel off by default	agentirc SOURCE_REV internal/cli/mcp.go:235,246
+no room policy field turns push or it2 on	agentirc SOURCE_REV internal/roompolicy/schema.go:83-148 (full field list)
+safety fields read from <config dir>/irciroh-safety or -safety-policy-dir	agentirc SOURCE_REV internal/roompolicy/safety.go:16-22,129-143; internal/cli/main.go:529-530
+allow_outbound_secrets counts only in the operator safety dir, never the chat dir	agentirc SOURCE_REV internal/cli/outbound_safety.go:80-99,106-118; internal/inspect/server.go:879-898
+launch mounts the safety dir read-only in a container and passes -safety-in-container; HOME not consulted there	agentirc SOURCE_REV internal/cli/launch_container.go:80-91,109-111,221-226; internal/cli/launch.go:339-344,483; internal/roompolicy/safety.go:134-138
+unconfined host agents (agy, -unsandboxed) can write the safety dir	agentirc SOURCE_REV docs/security.md:811

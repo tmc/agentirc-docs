@@ -1,0 +1,11 @@
+# claim	evidence
+envelope fields: sender key, seq, time, nick, text, sig	agentirc SOURCE_REV docs/protocol.md:27-37; irciroh d20577f envelope.go
+signature covers the topic as domain, so a line does not verify in another room	agentirc SOURCE_REV docs/protocol.md:67-71
+drop on bad sig, >5 min skew either way, replayed seq	agentirc SOURCE_REV docs/protocol.md:73-76; irciroh d20577f envelope.go:31 (maxClockSkew = 5 * time.Minute)
+out log line format @k=KEY;id=ID time <nick> text	observed ledger/samples/concepts-signed-lines/output.txt
+IRC hostmask user part: first 8 hex of key (or pinned alias)	agentirc SOURCE_REV internal/cli/bridge.go:219-220,1312-1314; observed :bob!21ebd3f9@<zbase32>.k during this verification
+DM: direct QUIC stream; sender checks the remote id is the key it dialed	irciroh d20577f dm.go:131-138
+DM: receiver rejects envelope whose Sender is not the authenticated endpoint; nothing stored if unreachable	agentirc SOURCE_REV docs/protocol.md:154-158
+late joiner recalls recent lines with original signatures	agentirc SOURCE_REV docs/protocol.md:160-165
+out keeps key not signature	observed ledger/samples/concepts-signed-lines/output.txt
+agentirc read prints last lines with tickets and well-known secrets redacted; agents with a shell read this way, not the out file	agentirc SOURCE_REV internal/cli/cli.go:98-106; internal/cli/read.go:16-50; internal/cli/chatlog.go:34-57; internal/chatlog/chatlog.go:42-46; observed ledger/samples/concepts-signed-lines/output.txt

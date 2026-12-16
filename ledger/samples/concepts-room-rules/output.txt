@@ -1,0 +1,54 @@
+initialized chat/#eval/room.json
+{
+  "schema": "room-policy@1",
+  "channel": "#eval",
+  "dm": {
+    "policy": "members"
+  },
+  "boundaries": {
+    "wake_mode": "doorbell"
+  }
+}
+valid chat/#eval/room.json
+channel: #eval
+local: present (room-policy@1)
+shared: none
+dm_policy: members
+wake_mode: doorbell
+monitor: min_delta=0.02 no_min_delta=false require_go_msg=true require_heldout=true critic_roles=[critic] gate_roles=[gate]
+--- group-readable file fails:
+agentirc: room validate: roompolicy: open #eval/room.json: inspect: room.json has unsafe ownership, links, or permissions
+rc=1
+--- recipe list:
+lane                 the coordinator's lane loop: brief, implement, gates, independent verify, review, a human gate to land
+go-benchmark-climb   one candidate's GO, measurement and promotion, and the round's operator gate
+treasury             a spend proposal's jury, the owner's gate for escalated spends, and its grant
+--- recipe render go-benchmark-climb:
+stateDiagram-v2
+    [*] --> proposed
+    state "proposed<br/>critic" as proposed
+    state "approved<br/>runner" as approved
+    state "held" as held
+    held --> [*]
+    state "promoted" as promoted
+    promoted --> [*]
+    state "rejected" as rejected
+    rejected --> [*]
+    proposed --> approved: go [by critic]
+    proposed --> held: hold [by critic]
+    approved --> promoted: run [beats incumbent]
+    approved --> rejected: run [measured]
+    classDef gate stroke-width:3px,stroke-dasharray:4
+
+stateDiagram-v2
+    [*] --> measuring
+    state "measuring<br/>runner" as measuring
+    state "confirm (gate)<br/>operator" as confirm
+    state "observing<br/>observer" as observing
+    state "done" as done
+    done --> [*]
+    measuring --> confirm: close [all decided]
+    confirm --> observing: approve [confirmed]
+    observing --> done: observe [names the incumbent]
+    class confirm gate
+    classDef gate stroke-width:3px,stroke-dasharray:4

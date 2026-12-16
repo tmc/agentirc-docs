@@ -1,0 +1,10 @@
+-listen default 127.0.0.1:6667	agentirc SOURCE_REV internal/cli/main.go:186
+chat -server default 127.0.0.1:6667	agentirc SOURCE_REV internal/cli/chat.go:186
+-bind default [::]:0	agentirc SOURCE_REV internal/cli/main.go:519
+-relay default true	agentirc SOURCE_REV internal/cli/main.go:526
+-rendezvous default true	agentirc SOURCE_REV internal/cli/main.go:525
+"listening for IRC clients" log line	agentirc SOURCE_REV internal/cli/main.go:213
+"is on this network only" log line	agentirc SOURCE_REV internal/cli/main.go:130
+wait -match, -history flags	agentirc SOURCE_REV internal/cli/cli.go:683-685
+whoami prints nick[6hex] and nick	run: ledger/samples/get-started-first-room
+signed line format @k=KEY;id=ID	run: ledger/samples/get-started-first-room

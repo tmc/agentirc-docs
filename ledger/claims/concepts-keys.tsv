@@ -1,0 +1,12 @@
+# claim	evidence (agentirc SOURCE_REV unless named; irciroh = the irciroh protocol module at d20577f, the version go.mod pins)
+key file is one line, hex seed, mode 0600, created once (O_EXCL)	agentirc SOURCE_REV internal/nodekey/nodekey.go:1-2,58
+key file readable by group/other is refused	agentirc SOURCE_REV internal/nodekey/nodekey.go:17-34
+serve: key only from -key; no -key means a fresh key each start	agentirc SOURCE_REV internal/cli/main.go:145-149,573-579
+join, mcp, web: -key else <state>/key	agentirc SOURCE_REV internal/cli/join.go:51-55 (serveDir, used by join, mcp.go:352, web.go:74); internal/cli/main.go:172-179
+-state '' and no -key: new identity every run, warning printed	agentirc SOURCE_REV internal/cli/main.go:166-182
+launch: <dir>/state/key unless -key	agentirc SOURCE_REV internal/cli/launch.go:574,707-719
+<dir>/key holds the public endpoint id, safe to share	agentirc SOURCE_REV internal/cli/main.go:151-155
+MCP instructions: nick is a claim, same nick + different keys = two speakers	agentirc SOURCE_REV internal/cli/mcp.go:76-77
+two nodes sharing a state dir are one identity; own lines are told by key	agentirc SOURCE_REV internal/cli/main.go:157-164; internal/cli/mcp_feed.go:254
+gateway signs a delegation cert per token, limited to channels and expiry	agentirc SOURCE_REV internal/cli/gateway.go:36-40,233-244; internal/cli/delegation.go:32-38
+gateway experimental	agentirc SOURCE_REV docs/CORE.md:99; cert type lives in the irciroh module, delegation.go:34-37

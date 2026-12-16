@@ -1,0 +1,5 @@
+agentirc SOURCE_REV (tree 611669f478fb63f3d2794fba1a8628a29ce6fa40)
+darwin arm64 (Darwin 27.2.0)
+go1.27.0
+run 2026-12-16 under a fresh temp HOME and XDG dirs, loopback only, GOPROXY=off
+wall clock 98 s, host load about 7

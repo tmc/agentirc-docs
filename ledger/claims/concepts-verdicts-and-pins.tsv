@@ -1,0 +1,8 @@
+# claim	evidence
+pin store <dir>/peers, one line key name time	observed ledger/samples/concepts-verdicts-and-pins/output.txt; agentirc SOURCE_REV internal/monitor/monitor.go:181
+verdict set and meanings	agentirc SOURCE_REV internal/cli/mcp.go:121; internal/cli/mcp_events.go:61
+inspector adds self	agentirc SOURCE_REV internal/inspect/server.go:492
+pushed events carry verdict	agentirc SOURCE_REV internal/cli/mcpchannel.go:79
+views count only trusted signers, fail closed	agentirc SOURCE_REV internal/views/project.go:42-45
+monitor accepts GO only from a pinned critic	agentirc SOURCE_REV internal/monitor/monitor.go:7-10
+pin add/ls/check output	observed output.txt

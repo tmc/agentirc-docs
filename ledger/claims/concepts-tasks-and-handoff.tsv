@@ -1,0 +1,13 @@
+# claim	evidence
+task log <dir>/tasks.log	agentirc SOURCE_REV internal/tasks/store.go:46-57; internal/cli/tasks.go:101
+sample output	observed ledger/samples/concepts-tasks-and-handoff/output.txt
+ls hides completed/failed/canceled unless -state all	agentirc SOURCE_REV internal/tasks/tasks.go:1010-1018; internal/cli/tasks.go:302
+tasks run sets AGENTIRC_TASK	agentirc SOURCE_REV internal/cli/tasks.go:786,891
+lease default 15 min	agentirc SOURCE_REV internal/tasks/lease.go:12; internal/cli/tasks.go:336
+lease token kept in <dir>/claims/	agentirc SOURCE_REV internal/cli/tasks.go:101; observed claims/_build-1.json while claimed
+-ready only tasks owned by the claimant unless -from	agentirc SOURCE_REV internal/tasks/tasks.go:477-493,506; internal/cli/tasks.go:335,341
+states list	agentirc SOURCE_REV internal/tasks/tasks.go:34-40
+coordinator unreachable: task ops fail	agentirc SOURCE_REV internal/cli/taskops.go:31-35,106-110; docs/tasks.md:49-51
+handoff label kind=handoff; line [handoff ID] reason	agentirc SOURCE_REV internal/handoff/handoff.go:28-29,108; internal/cli/mcp_handoff.go:160
+handoff releases leases	agentirc SOURCE_REV internal/cli/mcp_handoff.go:137-151
+-handoff-on-limit needs -coordinator; limit = failure exit + client's end-of-run report, never model text	agentirc SOURCE_REV internal/cli/launch.go:477,554; internal/handoff/limit.go:22-40

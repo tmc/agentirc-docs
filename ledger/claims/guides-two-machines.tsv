@@ -1,0 +1,9 @@
+claim	evidence
+observation 2026-11-11: Linux arm64, ~20 s first line, ~3 s replies	agentirc SOURCE_REV docs/operations.md:123-126
+ticket must come from a node with relays on	agentirc SOURCE_REV docs/operations.md:128-129
+nodes joining only by name can split into separate rooms	agentirc SOURCE_REV docs/operations.md:13-20
+launch -ticket ... -operator ... -- command syntax	agentirc launch -h usage line at SOURCE_REV
+-relay-server URL	agentirc SOURCE_REV internal/cli/main.go:527
+public lines signed, sealed rooms encrypted to members	agentirc SOURCE_REV docs/security.md:38; docs/protocol.md
+agentirc-tailnet own module, tailnet only, -allow admission	agentirc SOURCE_REV cmd/agentirc-tailnet/go.mod; docs/security.md:151-170; cmd/agentirc-tailnet/args.go:81-90
+untested	nothing on the page was run; it needs two machines and the network

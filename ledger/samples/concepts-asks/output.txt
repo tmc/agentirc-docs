@@ -1,0 +1,13 @@
+@k=KEY;id=LINE_ID 2026-12-16T18:00:51Z <bob> hello from bob
+--- the ask in alice/#room/out:
+2026-12-16T18:00:54Z <agent> [ask 1b0c6633 to=KEY] merge #12 now? -- answer in this thread, or say: answer 1b0c6633 <text>
+--- agentirc inbox -dir alice:
+1b0c6633	#room	agent[e1f535]	merge #12 now?	open
+--- answer:
+answered 1b0c6633 in #room
+--- agent side:
+join: {"target": "#room", "uri": "irc:///%23room"}
+ask to an unpinned name: irc_ask: carol is not pinned to a key; pass the person's endpoint key, or pin it with agentirc pin add
+ask: {"answered": false}
+wait matched: True
+last line: [answer 1b0c6633] yes, merge it

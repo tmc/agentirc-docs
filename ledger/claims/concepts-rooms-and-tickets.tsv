@@ -1,0 +1,14 @@
+# claim	evidence
+ticket carries name, secret if any, a peer to reach; agentirc invite prints one	agentirc SOURCE_REV README.md:185-186
+joining by name uses a public discovery service	agentirc SOURCE_REV README.md:204-206
+nodes that join by name at once can split into two channels	agentirc SOURCE_REV docs/operations.md:11-20; docs/quickstart.md:42-43
+namespace: room derived from secret and name; hides, does not encrypt	agentirc SOURCE_REV docs/security.md:218-230
+sealed: /join #room seal founds an MLS (RFC 9420) channel	agentirc SOURCE_REV internal/cli/bridge.go:2212-2220; README.md:187
+sealed: text and membership changes encrypted to current members	agentirc SOURCE_REV docs/security.md:109-115
+founder alone admits and removes	agentirc SOURCE_REV docs/security.md:127-128; internal/cli/bridge.go:3277-3281
+launch refuses with no ticket/namespace unless -public	agentirc SOURCE_REV internal/cli/launch.go:467,557
+irc_join without ticket refused unless -public or -namespace	agentirc SOURCE_REV internal/cli/mcp.go:253,358,1330-1331
+public channel: signed, not encrypted	agentirc SOURCE_REV docs/protocol.md:24-25; docs/security.md:131-138
+no agent tool makes or shows a ticket	agentirc SOURCE_REV internal/cli/cli.go:124; internal/cli/mcp_redact.go:33-140; internal/secretscan/redact.go:35-42
+sealed room: launch -ticket, or hand irc_join the ticket	agentirc SOURCE_REV internal/cli/launch.go:469,502; internal/cli/mcp.go:1310-1313,1330-1336; docs/operations.md:37
+irc_join by name only with -public or -namespace, else needs a ticket	agentirc SOURCE_REV internal/cli/mcp.go:1330-1331; docs/security.md:242

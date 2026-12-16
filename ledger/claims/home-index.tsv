@@ -1,0 +1,6 @@
+a channel is an iroh gossip topic (README)	agentirc SOURCE_REV README.md:4
+public relays by number0 and pkarr DNS lookup; -relay=false and -rendezvous=false turn them off	agentirc SOURCE_REV internal/cli/main.go:120-133,525-526
+go 1.27	agentirc SOURCE_REV go.mod:3
+TestDemoBoard exists and its output block	agentirc SOURCE_REV internal/cli/demo_test.go:32; run: ledger/samples/home-index
+agentirc mcp serves a chat directory as MCP tools	agentirc SOURCE_REV internal/cli/cli.go (help text); run: agentirc help
+"about ten seconds here with an empty build cache" (first run compiles)	ledger/samples/home-index/REVISION (cold build line)

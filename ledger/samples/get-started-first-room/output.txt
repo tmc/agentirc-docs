@@ -1,0 +1,12 @@
+agentirc: keeping alice
+agentirc: node ALICE_KEY is on this network only; peers that are not directly routable cannot reach it
+endpoint ALICE_KEY
+listening for IRC clients on 127.0.0.1:16667
+agentirc: keeping bob
+agentirc: node BOB_KEY is on this network only; peers that are not directly routable cannot reach it
+@k=BOB_KEY;id=LINE_ID 2026-12-16T18:00:07Z <bob> hello from bob
+alice[69378c]	alice
+bob[c3a1ed]	bob
+agentirc: interrupted
+agentirc: interrupted
+# annotation, not program output: alice/ and bob/ each hold #room/ in in.sent key lock nick out; alice/#room holds in in.sent out

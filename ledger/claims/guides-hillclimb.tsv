@@ -1,0 +1,10 @@
+claim	evidence
+run-local.sh runs operator, pinned runner and unpinned spoof on loopback	agentirc SOURCE_REV examples/hillclimb/README.md:44
+run command and PASS line shape (best=, ignored_unverified=1, cmp ok)	run ledger/samples/guides-hillclimb/output.txt
+each candidate is the median of three measurements	agentirc SOURCE_REV examples/hillclimb/eval.sh:5,74
+--keep leaves the inspector running until Ctrl-C	agentirc SOURCE_REV examples/hillclimb/run-local.sh:13,28
+peers' directories removed on exit	agentirc SOURCE_REV examples/hillclimb/run-local.sh:63-65
+view.json excerpt (trusted_signers runner, metric ns_op, direction min)	agentirc SOURCE_REV examples/hillclimb/view.json:8-13
+eval.sh contract: <candidate> <artifact_out_path>, one JSON object with candidate, metric, status, note	agentirc SOURCE_REV examples/hillclimb/README.md:49-52
+README shows queueing candidates with agentirc tasks run	agentirc SOURCE_REV examples/hillclimb/README.md:63
+"about a minute and a half"	wall clock 98 s at SOURCE_REV, ledger/samples/guides-hillclimb/REVISION

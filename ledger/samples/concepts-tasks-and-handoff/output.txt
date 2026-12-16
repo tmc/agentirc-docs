@@ -1,0 +1,13 @@
+1
+2
+#1  claimed (epoch 1)  write the release notes
+--- claims while claimed:
+_build-1.json
+completed 1
+#1  completed  write the release notes
+#2  ready      tag v1.2
+--- ls without -state:
+#2  ready      tag v1.2
+working on task 2
+completed 2
+--- claims dir:

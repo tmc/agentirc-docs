@@ -1,0 +1,15 @@
+usage: agentirc <command> [flags]
+
+commands:
+  serve       run an iroh node and a local IRC bridge in front of it
+  invite      ask a running serve bridge for a channel ticket
+  chat        attach to a running serve bridge and mirror channels to files
+  join        run serve and chat in one process with no TCP port
+  wait        block until a matching line is appended to a log and print it
+  read        print the last lines of a log with tickets and secrets redacted
+  agent       run a command for each incoming message and post its stdout
+  mcp         serve a chat directory over stdio as Model Context Protocol tools
+  launch      start claude, codex, agy, freehand, or exo configured as a channel
+agentirc v0.0.0-20261216175934-499f00eb2a7b
+0
+# annotation, not program output: CGO_ENABLED=0 build exits 0; the default build lists wip and wag, the agentirc_noext build lists neither

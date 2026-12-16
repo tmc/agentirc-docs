@@ -1,0 +1,19 @@
+=== RUN   TestDemoBoard
+2026/12/16 10:01:04 keeping PATH/TestDemoBoard…/001
+agentirc: node KEY is on this network only; peers that are not directly routable cannot reach it
+2026/12/16 10:01:05 keeping PATH/TestDemoBoard…/003
+agentirc: node KEY is on this network only; peers that are not directly routable cannot reach it
+    demo_test.go:39: person 14332c is the coordinator; agentb c876be joined
+2026/12/16 10:01:05 keeping PATH/TestDemoBoard…/005
+agentirc: node KEY is on this network only; peers that are not directly routable cannot reach it
+    demo_test.go:70: agent A exited 1; launch: agentirc: claude stopped on a usage limit (exit 1); handing off
+    demo_test.go:74: agentb heard the doorbell for task 1, signed by 2ef108
+    demo_test.go:83: agentb claimed 1 at epoch 1: doing "writing the release notes", next "ask the person whether to tag v1.2"
+    demo_test.go:122: the person's inbox at http://127.0.0.1:64755/inbox shows ask f5b234eb from c876be
+    demo_test.go:136: the person answered through POST /api/inbox/f5b234eb/answer
+    demo_test.go:143: agentb woke: answered by 14332c: "yes, tag it"
+    demo_test.go:157: the coordinator records task 1 completed: "tagged v1.2"
+--- PASS: TestDemoBoard (2.07s)
+PASS
+ok  	…/internal/cli	2.338s
+# annotation, not program output: wall clock 5 s with a warm build cache, host load about 7

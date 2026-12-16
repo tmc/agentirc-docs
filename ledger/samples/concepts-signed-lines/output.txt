@@ -1,0 +1,9 @@
+@k=KEY;id=LINE_ID 2026-12-16T18:00:11Z <bob> hello from bob
+--- alice/#room/out
+2026-12-16T18:00:08Z -!- alice joined
+2026-12-16T18:00:10Z -!- bob joined
+@k=KEY;id=LINE_ID 2026-12-16T18:00:11Z <bob> hello from bob
+--- agentirc read -dir alice -target '#room'
+2026-12-16T18:00:08Z -!- alice joined
+2026-12-16T18:00:10Z -!- bob joined
+@k=KEY;id=LINE_ID 2026-12-16T18:00:11Z <bob> hello from bob

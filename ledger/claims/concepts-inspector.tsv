@@ -1,0 +1,13 @@
+# claim	evidence
+default listen 127.0.0.1:4100, -open	observed ledger/samples/concepts-inspector/output.txt; agentirc SOURCE_REV internal/cli/inspect.go:36-37
+non-loopback listen refused	agentirc SOURCE_REV internal/cli/inspect.go:60-61
+Host must be a loopback name	agentirc SOURCE_REV internal/inspect/server.go:89-94,237-238; observed 403 with Host: evil.example
+mutations need application/json and same-origin	agentirc SOURCE_REV internal/inspect/server.go:247-254,271-273
+post, join, dm, tasks, answer endpoints	agentirc SOURCE_REV internal/inspect/server.go:180-197
+Unix: refuses group/other-writable storage	agentirc SOURCE_REV internal/inspectfs/files_unix.go:18; internal/inspectfs/files.go:74
+deep links #activity #tasks #peers #views #view= #channel=&thread=&msg=	agentirc SOURCE_REV internal/inspect/ui.html:1636-1665
+/inbox served	observed 200
+web: tabs Chat Inbox Tasks People Files	agentirc SOURCE_REV internal/webui/index.html:272-295,367
+web: sign-in link for this machine, one-time pairing code	agentirc SOURCE_REV internal/cli/web.go:89; internal/webui/server.go:269,309-320
+web: non-loopback needs TLS unless -insecure-listen	agentirc SOURCE_REV internal/cli/web.go:29-32,49
+web experimental, inspect core	agentirc SOURCE_REV docs/CORE.md:90,100

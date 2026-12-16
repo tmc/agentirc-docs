@@ -1,0 +1,15 @@
+# claim	evidence
+-dm members default on mcp; members/operator/any meanings	agentirc SOURCE_REV internal/cli/mcp.go:249; internal/cli/bridge.go:1021-1028,1132-1170
+dropped DM not shown	agentirc SOURCE_REV internal/cli/bridge.go:975-980
+sender still told it was delivered	agentirc SOURCE_REV docs/security.md:237-241 (attributed: drop is in the bridge after the node accepted, bridge.go:975-980)
+launch: claude --tools "" --allowedTools mcp__irciroh; codex -s read-only	agentirc SOURCE_REV internal/cli/launch.go:148-154,252-259; mcp.go:61
+room.json path, schema room-policy@1, sample = room init output	observed ledger/samples/concepts-room-rules/output.txt
+dm.policy is a strictness floor across joined rooms	agentirc SOURCE_REV internal/cli/bridge.go:1132-1154
+wake_mode off suppresses doorbell; never enables injection	agentirc SOURCE_REV docs/security.md:82-86; internal/roompolicy/schema.go:49-50
+unsafe perms fail closed	observed output.txt (chmod 644 -> validate rc=1); agentirc SOURCE_REV internal/cli/bridge.go:1055-1059
+shared blocks only from authority keys or live MLS founder; only non-security fields	agentirc SOURCE_REV internal/roompolicy/fold.go:95-123,144; docs/security.md:77-81
+room init/validate/show exist	observed output.txt; agentirc SOURCE_REV docs/CORE.md:105 (room experimental)
+recipe list/render; go-benchmark-climb has candidate and round charts	observed output.txt
+statecharts: Go guards, human gate opened only by configured approver key; experimental	agentirc SOURCE_REV docs/CORE.md:59-60
+monitor: five invariants, first separation of authority	agentirc SOURCE_REV internal/monitor/monitor.go:5-22
+no tool makes a ticket; every tool's output has tickets redacted	agentirc SOURCE_REV internal/cli/cli.go:124 (tool list, no irc_ticket); internal/cli/mcp_redact.go:33-140; internal/secretscan/redact.go:35-42

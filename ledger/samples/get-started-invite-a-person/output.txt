@@ -1,0 +1,20 @@
+PASS
+== bob-irc.txt ==
+:irciroh 001 bob :welcome to irciroh, bob!324f4cb9@HOST.k
+:irciroh 002 bob :your host is irciroh, running on endpoint BOB_KEY
+:irciroh 003 bob :this server keeps no logs and has no operators; what a channel replays on joining is what its peers recall
+:irciroh 004 bob irciroh irciroh-1 i nt
+:irciroh 005 bob CHANTYPES=# CHANMODES=,,,mnt PREFIX=(ov)@+ CHANNELLEN=50 NICKLEN=32 TOPICLEN=307 AWAYLEN=200 KICKLEN=255 USERLEN=18 MODES=1 SAFELIST NETWORK=irciroh CASEMAPPING=rfc1459 TARGMAX=PRIVMSG:1,NOTICE:1 CHATHISTORY=100 :are supported by this server
+:irciroh 422 bob :no message of the day
+:bob!324f4cb9@HOST.k JOIN #room
+:irciroh 331 bob #room :no topic is set
+:irciroh 353 bob = #room :bob
+:irciroh 366 bob #room :end of /NAMES list
+:alice!e219cf53@HOST.k JOIN #room
+:alice!e219cf53@HOST.k PRIVMSG #room :hi bob, welcome
+ERROR :client quit
+== alice-irc.txt (tail) ==
+:bob!324f4cb9@HOST.k JOIN #room
+:bob!324f4cb9@HOST.k PRIVMSG #room :hello alice
+ERROR :client quit
+# annotation, not program output: HOST is the 52-character base32 form of the key; the hostmask user is the key's first eight hex digits: e219cf53 for endpoint e219cf53…, 324f4cb9 for 324f4cb9…
